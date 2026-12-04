@@ -1,0 +1,110 @@
+/* ---------- Main ---------- */
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+}
+
+body {
+  background-color: #1f1d1bf6;
+}
+
+/* ---------- Header ---------- */
+.nf-header {
+  background-color: #1f1d1b;
+}
+
+.nf-logo {
+  color: #e50914 !important;
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 2rem;
+  margin-right: 1.5rem;
+}
+
+.nf-header .nav-link {
+  color: #b3b3b3;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.nf-header .nav-link:hover {
+  color: #e5e5e5;
+}
+
+.nf-header .nav-link.active {
+  color: #fff;
+  font-weight: 700;
+}
+
+.nf-search {
+  width: 220px;
+  background-color: #1f1d1b;
+  border: 1px solid #495057;
+  color: #fff;
+}
+
+.nf-search::placeholder {
+  color: #adb5bd;
+}
+
+.nf-search:focus {
+  background-color: #1f1d1b;
+  color: #fff;
+  border-color: #adb5bd;
+  box-shadow: none;
+}
+
+.nf-header-link {
+  color: #fff;
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+/* ---------- Footer ---------- */
+.nf-footer {
+  background-color: #141414;
+  color: #808080;
+  padding: 3rem 0;
+  margin-top: 2rem;
+  width: 100%;
+}
+
+.nf-footer-inner {
+  max-width: 980px;
+}
+
+.nf-socials a {
+  color: #808080;
+}
+
+.nf-socials a:hover,
+.nf-footer-link:hover {
+  color: #b3b3b3;
+}
+
+.nf-footer-link {
+  color: #808080;
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+.nf-service-code {
+  color: #808080;
+  border-color: #808080;
+  border-radius: 0;
+  font-size: 0.8rem;
+}
+
+.nf-copyright {
+  font-size: 0.7rem;
+}
+
+.nf-h4 {
+  color: #ffffff;
+}
