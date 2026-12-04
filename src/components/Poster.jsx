@@ -1,3 +1,15 @@
-export function Poster({ url }) {
-  return <img src={url} alt="Movie poster" style={{ maxWidth: "100%" }} />;
+
+export function Poster({ url, onClick }) {
+  return (
+    <img
+      src={url}
+      className="img-fluid"
+      style={{ cursor: "pointer" }}
+      onClick={onClick}
+    />
+  );
 }
+
+
+
+
