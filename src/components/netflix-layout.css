@@ -108,3 +108,18 @@ body {
 .nf-h4 {
   color: #ffffff;
 }
+
+
+
+
+/* ---------- animazioni ---------- */
+.nf-poster-col {
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nf-poster-col:hover {
+  transform: scale(1.15);
+  z-index: 10; /* sit above the neighbouring posters */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}

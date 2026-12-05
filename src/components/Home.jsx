@@ -12,7 +12,7 @@ function MovieRow({ title, movies, onSelect }) {
       <h4 className="nf-h4">{title}</h4>
       <Row md={10} className="g-0 mb-4">
         {movies.map((m) => (
-          <Col key={m.imdbID}>
+          <Col key={m.imdbID} className="nf-poster-col">
             <Poster url={m.Poster} onClick={() => onSelect(m.imdbID)} />
           </Col>
         ))}
